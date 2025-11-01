@@ -1,0 +1,10 @@
+.nav-item {
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.nav-item:hover {
+    background-color: grey;
+    color: black;
+    transition: all 0.5s ease;
+    border-radius: 5px;
+}
